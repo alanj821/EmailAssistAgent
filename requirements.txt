@@ -1,0 +1,7 @@
+Aspose.Email-for-Python-via-NET
+python-dotenv
+scikit-learn
+numpy
+fastapi
+uvicorn
+httpx
